@@ -5638,7 +5638,7 @@ void main() {
                 function setupStudioControls() {
                   const sidebar=document.getElementById('left-sidebar');
                   const old=sidebar.querySelectorAll('.top-left-panel'),custom=old[0],interaction=old[1],resources=document.querySelector('.bottom-left-panel'),dock=document.getElementById('valley-dock');
-                  const header=document.createElement('header');header.className='studio-header';header.innerHTML='<small>WINTER REVERIE · STUDIO</small><h2>圣诞快乐劳伦斯先生</h2><p>雪峰、灯火与星河。<br>每一次取景，都是一段冬日故事。</p>';sidebar.prepend(header);
+                  const header=document.createElement('header');header.className='studio-header';header.innerHTML='<small>WINTER REVERIE · STUDIO</small><h2>圣诞快乐黄禄晓</h2><p>雪峰、灯火与星河。<br>每一次取景，都是一段冬日故事。</p>';sidebar.prepend(header);
                   function section(title,open=false){const d=document.createElement('details');d.className='studio-section';d.open=open;const s=document.createElement('summary');s.textContent=title;d.append(s);const content=document.createElement('div');content.className='studio-content';d.append(content);sidebar.append(d);return content;}
                   function move(id,target,wrapper='.control-row'){const node=document.getElementById(id);target.append(wrapper?node.closest(wrapper):node);}
                   const cameraPanel=section('01  ·  取景与沉浸',true);
